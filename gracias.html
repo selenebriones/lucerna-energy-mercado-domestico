@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Gracias! | Lucerna Energy</title>
+    <meta name="description" content="Gracias por contactar a Lucerna Energy.">
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Config & Custom CSS -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e293b', 
+                        accent: '#1f56a7', 
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 flex flex-col min-h-screen">
+    
+    <!-- Nav Placeholder -->
+    <nav class="bg-white/90 backdrop-blur-md sticky top-0 z-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html">
+                        <img src="img/lucerna-logo-n.png" alt="Lucerna Energy" class="h-10 w-auto">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gracias Section -->
+    <main class="flex-grow flex items-center justify-center p-6">
+        <div class="max-w-xl mx-auto w-full bg-white rounded-xl shadow-sm border border-slate-200 p-10 text-center">
+            <div class="w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-circle-2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h1 class="font-heading text-3xl font-bold text-slate-900 mb-4">¡Gracias por contactarnos!</h1>
+            <p class="text-slate-600 text-lg mb-8">Hemos recibido tu solicitud correctamente. Un asesor técnico de Lucerna Energy revisará tu información y se pondrá en contacto contigo a la brevedad para enviarte una propuesta personalizada.</p>
+            <a href="index.html" class="inline-block py-3 px-8 bg-[#2b5ba3] text-white font-semibold rounded hover:bg-blue-800 transition-colors drop-shadow-sm">
+                Volver al inicio
+            </a>
+        </div>
+    </main>
+
+    <!-- Simple Footer -->
+    <footer class="bg-white border-t border-slate-200 py-8 text-center text-slate-500 text-sm">
+        <p>&copy; 2026 Lucerna Energy. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

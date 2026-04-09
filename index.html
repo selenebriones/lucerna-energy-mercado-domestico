@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucerna Energy | Paneles Solares en Nuevo León</title>
+    <meta name="description" content="Especialistas en energía fotovoltaica diseñada para la optimización del consumo eléctrico y la independencia energética en hogares.">
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Config & Custom CSS -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f172a', /* Navy Industrial */
+                        accent: '#16a34a', /* Verde Energía */
+                        surface: '#f8fafc', /* Slate-50 */
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="text-slate-600 antialiased bg-white">
+
+    <!-- Header / Hero Section with Lead Form -->
+    <header class="relative bg-primary pt-12 pb-20 lg:pt-24 lg:pb-32 overflow-hidden">
+        <!-- Background Pattern/Image with dark overlay -->
+        <div class="absolute inset-0 opacity-40">
+            <img src="img/hero-mty.jpg" class="w-full h-full object-cover" alt="Instalación de paneles solares residenciales Monterrey">
+        </div>
+        
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-8 z-10">
+            <div class="mb-12">
+                <img src="img/lucerna-logo.png" alt="Lucerna Energy Logo" class="h-12 md:h-16 w-auto">
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Left Title -->
+                <div>
+                    <h1 class="font-heading text-white text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight">
+                        Venta e instalación de paneles solares en Nuevo León
+                    </h1>
+                </div>
+                <!-- Right Text & Button -->
+                <div class="text-center lg:max-w-md lg:ml-auto">
+                    <p class="text-lg text-white font-medium leading-relaxed mb-6">
+                        Especialistas en energía fotovoltaica diseñada para<br class="hidden lg:block"/>
+                        la optimización del consumo eléctrico y la<br class="hidden lg:block"/>
+                        independencia energética en hogares.
+                    </p>
+                    <a href="#" onclick="window.scrollTo(0, document.body.scrollHeight)" class="inline-block py-3 px-8 bg-blue-600 text-white font-semibold rounded shadow-sm hover:bg-blue-700 transition-colors">
+                        Cotiza tu proyecto ahora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Alternating Section 1 -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 bg-surface">
+            <!-- Text (Left) -->
+            <div class="flex items-center justify-center p-12 lg:p-24 order-2 lg:order-1">
+                <div class="max-w-lg">
+                    <h3 class="font-heading text-3xl font-bold text-primary mb-4">Paneles solares para casas</h3>
+                    <p class="text-lg text-slate-600 leading-relaxed">
+                        Implementamos energía solar de alto rendimiento mediante paneles solares diseñados para cubrir la demanda de climatización y confort sin comprometer la estética de tu propiedad.
+                    </p>
+                </div>
+            </div>
+            <!-- Image (Right) -->
+            <div class="h-80 lg:h-auto order-1 lg:order-2">
+                <img src="img/service-mty.jpg" class="w-full h-full object-cover" alt="Paneles solares residenciales Monterrey">
+            </div>
+        </section>
+
+        <!-- Alternating Section 2 -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 bg-white">
+            <!-- Image (Left) -->
+            <div class="h-80 lg:h-auto order-1">
+                <img src="img/battery-res.jpg" class="w-full h-full object-cover" alt="Sistemas de baterías residenciales">
+            </div>
+            <!-- Text (Right) -->
+            <div class="flex items-center justify-center p-12 lg:p-24 order-2">
+                <div class="max-w-lg">
+                    <h3 class="font-heading text-3xl font-bold text-primary mb-4">Continuidad y Almacenamiento</h3>
+                    <p class="text-lg text-slate-600 leading-relaxed">
+                        Nuestros sistemas pueden integrarse con baterías solares y sistemas de almacenamiento de energía para asegurar el respaldo y la continuidad del suministro en tu hogar ante cualquier falla en la red.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Independence -->
+        <section class="py-16 bg-slate-900 px-6">
+            <div class="max-w-7xl mx-auto flex flex-col items-start text-left">
+                <h2 class="font-heading text-2xl md:text-3xl font-bold text-white mb-6">Da el siguiente paso hacia la independencia energética de tu empresa.</h2>
+                <a href="https://www.lucernaenergy.com/" target="_blank" class="inline-block py-3 px-8 bg-blue-600 text-white font-semibold rounded shadow-sm hover:bg-blue-700 transition-colors">
+                    ¡Contáctanos!
+                </a>
+            </div>
+        </section>
+
+        <!-- Beneficios -->
+        <section class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-primary mb-16 text-center">Beneficios de la transición energética</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-16">
+                    <div class="flex flex-col items-start px-4">
+                        <i data-lucide="trending-down" class="text-slate-400 w-16 h-16 mb-4"></i>
+                        <div class="w-12 h-0.5 bg-slate-300 mb-6"></div>
+                        <h3 class="font-bold text-slate-500 text-lg mb-2">Ahorro económico</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Reducción inmediata en la facturación eléctrica de tu residencia o empresa ante CFE.
+                        </p>
+                    </div>
+                    <div class="flex flex-col items-start px-4">
+                        <i data-lucide="pie-chart" class="text-slate-400 w-16 h-16 mb-4"></i>
+                        <div class="w-12 h-0.5 bg-slate-300 mb-6"></div>
+                        <h3 class="font-bold text-slate-500 text-lg mb-2">Alto retorno</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Proyectos diseñados con ingeniería de precisión para asegurar un retorno de inversión de 2 a 3 años.
+                        </p>
+                    </div>
+                    <div class="flex flex-col items-start px-4">
+                        <i data-lucide="sun" class="text-slate-400 w-16 h-16 mb-4"></i>
+                        <div class="w-12 h-0.5 bg-slate-300 mb-6"></div>
+                        <h3 class="font-bold text-slate-500 text-lg mb-2">Alta durabilidad</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Implementación de paneles solares fotovoltaicos de larga útil y bajos requerimientos de mantenimiento.
+                        </p>
+                    </div>
+                    <div class="flex flex-col items-start px-4">
+                        <i data-lucide="leaf" class="text-slate-400 w-16 h-16 mb-4"></i>
+                        <div class="w-12 h-0.5 bg-slate-300 mb-6"></div>
+                        <h3 class="font-bold text-slate-500 text-lg mb-2">Sustentabilidad</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Adopción de energía limpia en pro de un estilo de vida sustentable y consciente con el ambiente.
+                        </p>
+                    </div>
+                    <div class="flex flex-col items-start px-4">
+                        <i data-lucide="shield-check" class="text-slate-400 w-16 h-16 mb-4"></i>
+                        <div class="w-12 h-0.5 bg-slate-300 mb-6"></div>
+                        <h3 class="font-bold text-slate-500 text-lg mb-2">Confiabilidad</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Continuidad y soporte del suministro eléctrico, ideal para resguardarte en las temporadas críticas.
+                        </p>
+                    </div>
+                    <div class="flex flex-col items-start px-4">
+                        <i data-lucide="home" class="text-slate-400 w-16 h-16 mb-4"></i>
+                        <div class="w-12 h-0.5 bg-slate-300 mb-6"></div>
+                        <h3 class="font-bold text-slate-500 text-lg mb-2">Plusvalía</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Incremento directo y garantizado en la plusvalía y en el correspondiente valor de mercado de tu propiedad.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ¿Por qué elegirnos? -->
+        <section class="py-20 bg-[#F6F6F6]">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-16 max-w-3xl mx-auto">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold text-primary mb-4">¿Por qué elegirnos?</h2>
+                    <p class="text-lg text-slate-600">Contamos con la infraestructura necesaria para operar en las zonas residenciales de mayor demanda en el estado, garantizando que cada panel solar soporte las condiciones climáticas de la región.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-[#1f56a7]/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="award" class="text-[#1f56a7] w-8 h-8"></i>
+                        </div>
+                        <h4 class="font-heading text-xl font-bold text-primary mb-3">Ingeniería con experiencia</h4>
+                        <p class="text-slate-600">Más de 10 años de experiencia en el diseño e implementación de soluciones de energía fotovoltaica.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-[#1f56a7]/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="users" class="text-[#1f56a7] w-8 h-8"></i>
+                        </div>
+                        <h4 class="font-heading text-xl font-bold text-primary mb-3">Gestión personalizada</h4>
+                        <p class="text-slate-600">Project Manager asignado para coordinar desde la planeación técnica hasta la interconexión.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-[#1f56a7]/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="cpu" class="text-[#1f56a7] w-8 h-8"></i>
+                        </div>
+                        <h4 class="font-heading text-xl font-bold text-primary mb-3">Precisión técnica</h4>
+                        <p class="text-slate-600">Uso de metodología BIM para asegurar instalaciones estéticas, seguras y eficientes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic CTA Banner -->
+        <section class="relative py-12 px-6 overflow-hidden text-center">
+            <div class="absolute inset-0 z-0">
+                <div class="absolute inset-0 bg-black/50 z-10"></div>
+                <img src="img/banner-mty.jpg" alt="Paneles solares residenciales Monterrey" class="w-full h-full object-cover z-0">
+            </div>
+            <div class="relative z-20 max-w-4xl mx-auto">
+                <h2 class="font-heading text-xl md:text-2xl lg:text-3xl font-bold text-white leading-tight drop-shadow">
+                    Optimiza tu consumo eléctrico con la ingeniería eficiente y de alto rendimiento de Lucerna Energy.
+                </h2>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sección de Contacto / Footer -->
+    <footer id="contacto" class="bg-white text-slate-800 py-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+                
+                <!-- Columna Izquierda: Información de contacto -->
+                <div>
+                    <div class="mb-12">
+                        <img src="img/lucerna-logo-n.png" alt="Lucerna Energy Logo" class="h-12 w-auto">
+                    </div>
+                    
+                    <div class="space-y-8">
+                        <div>
+                            <h4 class="font-heading text-lg font-bold text-slate-900 mb-2">Dirección:</h4>
+                            <p class="text-slate-700 text-lg">Av. Ricardo Margain 335, Valle del Campestre,<br>Edificio 1.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-heading text-lg font-bold text-slate-900 mb-2">Teléfono:</h4>
+                            <p class="text-slate-700 text-lg">81 2355 7991</p>
+                        </div>
+                        <div>
+                            <h4 class="font-heading text-lg font-bold text-slate-900 mb-2">Correo Electrónico:</h4>
+                            <p class="text-slate-700 text-lg">sales@lucernaenergy.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-16 text-slate-500 text-sm">
+                        <p>&copy; 2026 Lucerna Energy. Todos los derechos reservados.</p>
+                    </div>
+                </div>
+                
+                <!-- Columna Derecha: Formulario Minimalista -->
+                <div>
+                    <h3 class="font-heading text-3xl md:text-4xl font-bold text-slate-900 mb-8">Solicita una propuesta personalizada para tu hogar</h3>
+                    
+                    <form id="leadForm" class="space-y-4">
+                        <!-- Nombre y Apellido -->
+                        <div>
+                            <input type="text" id="nombre" name="nombre" required class="w-full px-4 py-3 bg-white border border-slate-300 rounded text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-500 transition-colors" placeholder="Nombre y Apellido *">
+                        </div>
+                        
+                        <!-- Correo Electrónico -->
+                        <div>
+                            <input type="email" id="correo" name="correo" required class="w-full px-4 py-3 bg-white border border-slate-300 rounded text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-500 transition-colors" placeholder="Correo electrónico: *">
+                        </div>
+                        
+                        <!-- Número de teléfono -->
+                        <div>
+                            <input type="tel" id="telefono" name="telefono" required pattern="[0-9]{10}" class="w-full px-4 py-3 bg-white border border-slate-300 rounded text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-500 transition-colors" placeholder="Número de teléfono *" title="Debe contener 10 dígitos numéricos">
+                        </div>
+                        
+                        <!-- Tipo de solución -->
+                        <div>
+                            <select id="solucion" name="solucion" class="w-full px-4 py-3 bg-white border border-slate-300 rounded text-slate-500 focus:text-slate-800 focus:outline-none focus:border-blue-500 transition-colors">
+                                <option value="" disabled selected hidden>Tipo de solución...</option>
+                                <option value="Paneles solares para casa">Paneles solares para casa</option>
+                                <option value="Energía Solar Fotovoltaica">Energía Solar Fotovoltaica</option>
+                                <option value="Sistemas de Almacenamiento de Energía">Sistemas de Almacenamiento de Energía</option>
+                                <option value="Generación con Motores y Turbinas a Gas Natural">Generación con Motores y Turbinas a Gas Natural</option>
+                                <option value="Soluciones híbridas">Soluciones híbridas</option>
+                                <option value="Microredes">Microredes</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Ciudad -->
+                        <div>
+                            <input type="text" id="ciudad" name="ciudad" class="w-full px-4 py-3 bg-white border border-slate-300 rounded text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-500 transition-colors" placeholder="Ciudad">
+                        </div>
+                        
+                        <!-- Texto del proyecto -->
+                        <div>
+                            <textarea id="proyecto" name="proyecto" rows="4" class="w-full px-4 py-3 bg-white border border-slate-300 rounded text-slate-800 placeholder-slate-400 focus:outline-none focus:border-blue-500 transition-colors" placeholder="¿De qué se trata tu proyecto?"></textarea>
+                        </div>
+                        
+                        <!-- Submit -->
+                        <div class="pt-2 text-left">
+                            <button type="submit" id="submitBtn" class="inline-block py-3 px-10 bg-[#2b5ba3] text-white font-semibold rounded hover:bg-blue-800 transition-colors drop-shadow-sm">
+                                Enviar
+                            </button>
+                        </div>
+                        
+                        <!-- Mensaje de error -->
+                        <div id="formError" class="hidden mt-4 p-4 text-sm text-red-800 rounded bg-red-50 border border-red-200" role="alert">
+                            No se pudo enviar la información. Por favor, intente de nuevo.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Init Scripts -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            lucide.createIcons();
+            
+            const form = document.getElementById('leadForm');
+            const submitBtn = document.getElementById('submitBtn');
+            const formError = document.getElementById('formError');
+
+            if (form) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    if(formError) formError.classList.add('hidden');
+                    
+                    const formData = new FormData(form);
+                    submitBtn.disabled = true;
+                    submitBtn.innerText = "Enviando...";
+
+                    fetch('enviar.php', {
+                        method: 'POST',
+                        body: formData
+                    })
+                    .then(response => response.json())
+                    .then(data => {
+                        if(data.success) {
+                            window.location.href = 'gracias.html';
+                        } else {
+                            if(formError) formError.classList.remove('hidden');
+                            submitBtn.disabled = false;
+                            submitBtn.innerText = "Enviar";
+                        }
+                    })
+                    .catch(error => {
+                        console.error('Error:', error);
+                        if(formError) formError.classList.remove('hidden');
+                        submitBtn.disabled = false;
+                        submitBtn.innerText = "Enviar";
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
